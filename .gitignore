@@ -1,0 +1,50 @@
+# ------------------------------
+# Python cache & environment
+# ------------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+.env
+.venv/
+venv/
+ENV/
+env/
+
+# ------------------------------
+# OAuth credentials & tokens
+# ------------------------------
+credentials/*
+!credentials/README.md
+token_gmail.pkl
+token_sheets.pkl
+
+# ------------------------------
+# OS / Editor files
+# ------------------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ------------------------------
+# Jupyter / temp files
+# ------------------------------
+.ipynb_checkpoints/
+*.tmp
+*.swp
+
+# ------------------------------
+# Build / distribution
+# ------------------------------
+build/
+dist/
+*.egg-info/
+
+# ------------------------------
+# Optional: ignore large videos
+# ------------------------------
+*.mp4
+*.mov
+*.avi
